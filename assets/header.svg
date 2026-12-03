@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Dwi Aji Prasetyo</title>
+  <desc id="desc">Software Engineer building mobile apps, backend services and AI training tools.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7B82FE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7B82FE" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1000" height="260" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .greet, .role { opacity: 0; }
+    .greet { font-size: 22px; fill: #a6a7bd; animation: greet 16s infinite; }
+    .role { font-size: 20px; fill: #c9cae0; animation: role 16s infinite; }
+    .name { font-size: 46px; font-weight: 600; fill: #f4f4f8; letter-spacing: -0.5px; }
+    .accent { fill: #7B82FE; }
+    .caret { fill: #7B82FE; animation: blink 1s steps(1) infinite; }
+    .chip rect { fill: #14142a; stroke: #2e2f55; }
+    .chip text { font-size: 15px; fill: #d8d9f0; text-anchor: middle; }
+    .chip { animation: bob 6s ease-in-out infinite; }
+    @keyframes greet {
+      0% { opacity: 0; transform: translateY(6px); }
+      1.5%, 10.5% { opacity: 1; transform: translateY(0); }
+      12.5%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes role {
+      0% { opacity: 0; transform: translateX(-8px); }
+      2%, 22% { opacity: 1; transform: translateX(0); }
+      25%, 100% { opacity: 0; transform: translateX(8px); }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .greet, .role, .chip, .caret { animation: none; }
+      .first { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="260" fill="#0b0b14"/>
+    <circle cx="820" cy="40" r="260" fill="url(#glow)">
+      <animate attributeName="cx" values="820;760;820" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="0.5" y="0.5" width="999" height="259" rx="18" fill="none" stroke="#23233a"/>
+  </g>
+
+  <circle cx="54" cy="72" r="5" fill="#f4f4f8"/>
+  <g transform="translate(70 80)">
+    <text class="greet first">Hello</text>
+    <text class="greet" style="animation-delay:2s">Bonjour</text>
+    <text class="greet" style="animation-delay:4s">Ciao</text>
+    <text class="greet" style="animation-delay:6s">Olà</text>
+    <text class="greet" style="animation-delay:8s">Hallå</text>
+    <text class="greet" style="animation-delay:10s">Guten tag</text>
+    <text class="greet" style="animation-delay:12s">Hallo</text>
+    <text class="greet" style="animation-delay:14s">Halo</text>
+  </g>
+
+  <text class="name" x="48" y="142">I'm <tspan class="accent">Dwi Aji Prasetyo.</tspan></text>
+
+  <rect class="caret" x="48" y="172" width="4" height="24" rx="1"/>
+  <g transform="translate(64 191)">
+    <text class="role first">Mobile apps with Flutter and Kotlin Jetpack Compose</text>
+    <text class="role" style="animation-delay:4s">Backend services in Go, Python and Rust</text>
+    <text class="role" style="animation-delay:8s">LLM training and fine-tuning tools</text>
+    <text class="role" style="animation-delay:12s">Tactical games in Godot, on the side</text>
+  </g>
+
+  <g transform="translate(700 70)">
+    <g class="chip"><rect width="110" height="38" rx="19"/><text x="55" y="24">Flutter</text></g>
+    <g class="chip" style="animation-delay:-1s"><rect x="126" width="110" height="38" rx="19"/><text x="181" y="24">Kotlin</text></g>
+    <g class="chip" style="animation-delay:-2s"><rect x="30" y="56" width="90" height="38" rx="19"/><text x="75" y="80">Go</text></g>
+    <g class="chip" style="animation-delay:-3s"><rect x="136" y="56" width="100" height="38" rx="19"/><text x="186" y="80">Python</text></g>
+    <g class="chip" style="animation-delay:-4s"><rect y="112" width="90" height="38" rx="19"/><text x="45" y="136">Rust</text></g>
+    <g class="chip" style="animation-delay:-5s"><rect x="106" y="112" width="130" height="38" rx="19"/><text x="171" y="136">Apple MLX</text></g>
+  </g>
+</svg>
