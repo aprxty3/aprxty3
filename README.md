@@ -12,42 +12,7 @@ Software Engineer at PT. Digital Sekuriti Indonesia. I build mobile apps, backen
   <a href="mailto:d.ajiprasetyo43@gmail.com"><img src="https://img.shields.io/badge/Email-d.ajiprasetyo43-555?style=for-the-badge" alt="Email"></a>
 </p>
 
-### Personal projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aprxty3/project-baca"><img src="https://aprxty.site/assets/rotaria.webp" alt="Rotaria" width="100%"></a>
-      <b><a href="https://github.com/aprxty3/project-baca">Rotaria</a></b><br>
-      Open-access e-reader for public-domain literature: offline reading, spoiler-free recaps and semantic quote search.<br>
-      <sub>Rust (Axum, Leptos) · PostgreSQL pgvector · Redis Streams</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aprxty3/openwar"><img src="https://aprxty.site/assets/openwar.webp" alt="OpenWar" width="100%"></a>
-      <b><a href="https://github.com/aprxty3/openwar">OpenWar</a></b><br>
-      API gateway for ticket wars and flash sales: virtual waiting room and a distributed token bucket.<br>
-      <sub>Go · Redis Lua · NATS JetStream</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aprxty3/your_persona_controller"><img src="https://aprxty.site/assets/your_persona.webp" alt="Your Persona's" width="100%"></a>
-      <b><a href="https://github.com/aprxty3/your_persona_controller">Your Persona's</a></b><br>
-      AI psychological assessment with essay evaluation, PDF reports and shareable result cards.<br>
-      <sub>Go (Echo) · Next.js · PostgreSQL · Redis · Cloudflare R2</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aprxty3/tactical-rpg-godot-experimental"><img src="https://aprxty.site/assets/war_perang_tactics.webp" alt="War Perang Tactics" width="100%"></a>
-      <b><a href="https://github.com/aprxty3/tactical-rpg-godot-experimental">War Perang Tactics</a></b><br>
-      Turn-based tactical RPG with utility AI, fog of war and 320+ unit tests.<br>
-      <sub>Godot 4 · GDScript</sub>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>At work: what I'm building now</b></summary>
-<br>
+### What I'm building at work
 
 <table>
   <tr>
@@ -69,24 +34,20 @@ Software Engineer at PT. Digital Sekuriti Indonesia. I build mobile apps, backen
   </tr>
 </table>
 
-Earlier work includes the AI Care healthcare apps, the Callink secure messenger (Flutter, then native Kotlin Compose with the Matrix SDK) and Go backends for a healthcare marketplace and a sports ticketing platform. Full list on [aprxty.site](https://aprxty.site).
+### How I work with AI agents
 
-</details>
+<img src="assets/quad-layer.svg" alt="Quad-Layer Architecture: Claude Code, OpenCode and Antigravity share one memory in four layers. L0 Laya / Jev decision gate, L1 Graphify code graph, L2 OKF knowledge vault, L3 GBrain memory." width="100%">
 
 <details>
-<summary><b>Experience</b></summary>
+<summary><b>What each layer does</b></summary>
 <br>
 
-| Role | Where | When |
-|---|---|---|
-| Back End & AI Engineer | PT. Digital Sekuriti Indonesia | Apr 2025 - Present |
-| Mobile Dev Engineer | PT. Digital Sekuriti Indonesia | Dec 2021 - Present |
-| Program Participant | Make it in Munich | Dec 2025 - Present |
-| Mobile Engineer (freelance) | Muslim Fasting | Jun 2025 - Nov 2025 |
-| Mobile Developer (freelance) | PT Maju Berkah Adikarya | May 2024 - Dec 2024 |
-| Mobile Application Developer (freelance) | PT. Kiely Inovasi Pratama | Feb 2024 - May 2024 |
-| Mobile Developer (freelance) | CV. Karomap Semesta | Sep 2023 - Feb 2024 |
-| Mobile Developer (freelance) | SWUSHD Kitchens, London | Mar 2023 - Jul 2023 |
+Three coding agents work on the same projects as equal partners, so every fact has exactly one home and every agent reads it the same way. The layers are built on open-source tools; the architecture, rules and wiring between them are mine.
+
+- **L0, decision gate.** A local System One model (Laya, Jev-compatible) answers "which layer knows this?" without calling an LLM, and checks destructive commands such as `rm -rf`, `git push --force` or dropping a database before they run. A heuristic fallback keeps it working when the model is down.
+- **L1, [Graphify](https://github.com/Graphify-Labs/graphify).** A knowledge graph of every repository built from the AST, so agents ask for a symbol, its callers or a path between modules instead of grepping blindly.
+- **L2, OKF vault.** Architecture notes, ADRs, runbooks and onboarding SOPs as Open Knowledge Format Markdown in an Obsidian vault, versioned in git.
+- **L3, [GBrain](https://github.com/garrytan/gbrain).** Decisions and hand-offs between sessions, stored in PostgreSQL with pgvector, so the next agent picks up where the last one stopped.
 
 </details>
 
@@ -102,3 +63,5 @@ Earlier work includes the AI Care healthcare apps, the Callink secure messenger 
 - **Tooling:** Docker, GitHub Actions, Vercel, Linux
 
 </details>
+
+My open-source work is pinned below. Every project, including earlier mobile apps, is on [aprxty.site](https://aprxty.site).
