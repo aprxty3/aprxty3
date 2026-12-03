@@ -1,38 +1,29 @@
-### Hi! 👋 I'm Aji Prasetyo.
+### Hi, I'm Dwi Aji Prasetyo
 
-A Software Engineer who loves to create and share projects about MicroControl Project(IoT) and Mobile Technology!  I've enjoyed C++ (for MicroController Project), Mobile Apps with Dart(Flutter) and Kotlin(Compose), and Backend with Golang and Python to make it the main language in creating a project.
+Software Engineer at PT. Digital Sekuriti Indonesia, working across mobile, backend and AI infrastructure.
 
-- 🔭 I’m working as Software Engineer using Dart/Flutter, Kotlin, Golang and Python to develop Company product
-- 🌱 I’m learning Dart/Flutter, Kotlin, Golang, Python, NoSQL, SQL, and C++ for Embedded System (IoT/Arduino)
-- 👯 I’m looking to collaborate on That i mention above 
-- 📫 For more: <a href="https://aprxty.vercel.app/">aprxty.vercel.app</a>
+- Mobile apps with Flutter and Kotlin Jetpack Compose, from healthcare (AI Care) to secure messaging (Callink).
+- Backend services in Go, Python and Rust, built with Domain-Driven Design on PostgreSQL, Redis and message queues.
+- LLM fine-tuning infrastructure on Apple Silicon clusters with Apple MLX.
+- Games in Godot on the side.
 
+Portfolio: [aprxty.site](https://aprxty.site) | [LinkedIn](https://www.linkedin.com/in/ajiprasetyo43/) | [itch.io](https://aprxty3.itch.io/) | [Telegram](https://t.me/Aprxty) | [Email](mailto:d.ajiprasetyo43@gmail.com)
 
-### Tools and IDEs
-<img src="https://user-images.githubusercontent.com/60136319/158664305-5233c9f8-a544-43a1-b361-b357d48f5802.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/158664547-3e840d50-8f2b-4d10-8905-b5943bf85feb.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/158664733-8d6704e3-9e3c-4c18-86e8-1245ac510d4c.svg"/> &nbsp;
+### Currently building
 
-### Tech Stack
-<img src="https://user-images.githubusercontent.com/60136319/158672751-692e5a95-28e0-4adf-a2ae-c9f0edcd6739.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/158672795-cef2dfed-4128-46f1-920f-15b2e1e4ff6b.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/159161535-a0a9561b-badc-4edb-8580-20afc96deaf9.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/159161568-60daf69b-7e4f-4818-bb5a-6ad4378bb2fd.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/176727708-4063f7d6-efc4-4ce0-b2cc-79bed5e60842.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/160590435-97a8ab3a-5206-4244-b9e5-9ad5b4332965.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/158674482-2720580c-2865-4c36-8c8c-da62a125f533.svg"/> &nbsp;
-<img src="https://user-images.githubusercontent.com/60136319/158675652-38f8a493-7df8-48d3-9af5-f5709a22678d.svg"/> &nbsp;
- 
-  
-### Github Statistic
-<p align="left">
-<a href="https://github.com/aprxty3">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=aprxty3&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aprxty3&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+| Project | What it is | Stack |
+|---|---|---|
+| [Rotaria](https://github.com/aprxty3/project-baca) | Open-access e-reader for public-domain literature with offline reading and semantic quote search | Rust (Axum, Leptos), PostgreSQL pgvector, Redis Streams |
+| [Craft Anything](https://github.com/aprxty3/craft-anything) | Understand how any software works, and craft your own | Rust |
+| [OpenWar](https://github.com/aprxty3/openwar) | API gateway for ticket wars and flash sales: virtual waiting room and distributed rate limiting | Go, Redis Lua, NATS JetStream |
+| [Your Persona's](https://github.com/aprxty3/your_persona_controller) | AI psychological assessment platform with essay evaluation and shareable reports | Go (Echo), Next.js, PostgreSQL, Redis, Cloudflare R2 |
+| [War Perang Tactics](https://github.com/aprxty3/tactical-rpg-godot-experimental) | Turn-based tactical RPG with utility AI, fog of war and 320+ unit tests | Godot 4, GDScript |
 
-### and Overall, I code some...
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=@ajiprxty3&layout=compact&langs_count=10&count_private=true&v=2&theme=material-palenight&range=last_7_days" />
-</a>
+### Tech stack
+
+- **Mobile:** Dart (Flutter), Kotlin (Jetpack Compose)
+- **Backend:** Go (Echo), Python (FastAPI), Rust (Axum, Leptos)
+- **Web:** TypeScript, Next.js, React, Vue, Tailwind CSS
+- **Data:** PostgreSQL, Redis, RabbitMQ, NATS, S3 / Cloudflare R2
+- **AI:** Apple MLX, Hugging Face, Ollama, Gemini, Google ADK
+- **Tooling:** Docker, GitHub Actions, Vercel, Linux
